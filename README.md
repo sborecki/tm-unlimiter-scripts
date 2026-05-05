@@ -27,4 +27,20 @@ If not I can give a quick rundown:
 - Moon - custom physics for MoonCar allowing for mid-air control
 - Trollympics - think Shitfest/Bonkcup, but with Unlimiter; wild oddball ideas
 
+## Q&A
+
+**Q:** How do you know what method to use?
+
+**A:** Here is the ultimate reference document: https://github.com/tomek0055/TMUnlimiter/wiki/AngelScript. You can also import the `as.predefined` file to get hints inside the IDE yourself.
+
+
+**Q:** Are the functions optimized?
+
+**A:** Depends, but mostly not. All pieces of codes are from different time spans and my knowledge increased over time. Feel free to change stuff yourself if you find fit.
+
+
+**Q:** Was it vibe-coded?
+
+**A:** Not a single line of AI-slop, just regular tired programmer-slop :)
+
 GL HF! :)
